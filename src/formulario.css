@@ -1,0 +1,21 @@
+
+form {
+    width: 400px;
+    border: solid 1px;
+    border-radius: 6px;
+    padding: 10px;
+}
+
+form div {
+    margin: 6px;
+}
+
+form label {
+    display: inline-block;
+    width: 100px;
+    text-align: right;
+}
+
+#divbotao {
+    text-align: right;
+}

@@ -1,0 +1,10 @@
+header{
+    display: flex;
+   justify-content: center;
+    gap: 28px;
+
+}
+.logo{
+    width: 10%;
+    height: 35%;
+}

@@ -1,0 +1,10 @@
+table, tr, td, th {
+    margin: 0;
+    padding: 6px;
+    border: solid 1px;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: rgb(164, 56, 35);
+}
